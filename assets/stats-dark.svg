@@ -7,9 +7,9 @@
   <text class="mono" x="680" y="40" font-size="15" letter-spacing="2" fill="#9a9ca6">TOP LANGUAGES</text>
   <line x1="40" y1="60" x2="1160" y2="60" stroke="#ededf0" stroke-width="2"/>
   <line x1="640" y1="90" x2="640" y2="300" stroke="#2a2c33" stroke-width="1"/>
-  <text class="sans" x="40" y="150" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">2,392</text>
+  <text class="sans" x="40" y="150" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">2,394</text>
   <text class="mono" x="40" y="178" font-size="14" letter-spacing="1.5" fill="#9a9ca6">CONTRIBUTIONS / 1Y</text>
-  <text class="sans" x="240" y="150" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">752</text>
+  <text class="sans" x="240" y="150" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">754</text>
   <text class="mono" x="240" y="178" font-size="14" letter-spacing="1.5" fill="#9a9ca6">COMMITS / 1Y</text>
   <text class="sans" x="440" y="150" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">86</text>
   <text class="mono" x="440" y="178" font-size="14" letter-spacing="1.5" fill="#9a9ca6">PULL REQUESTS / 1Y</text>
@@ -20,7 +20,7 @@
   <text class="sans" x="440" y="270" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#ededf0">40</text>
   <text class="mono" x="440" y="298" font-size="14" letter-spacing="1.5" fill="#9a9ca6">REPOSITORIES</text>
   <clipPath id="bar"><rect x="680" y="100" width="480" height="14" rx="7"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="680.0" y="100" width="170.2" height="14" fill="#7d8bff" fill-opacity="1.00"/><rect x="850.2" y="100" width="158.7" height="14" fill="#7d8bff" fill-opacity="0.88"/><rect x="1008.9" y="100" width="48.6" height="14" fill="#7d8bff" fill-opacity="0.77"/><rect x="1057.5" y="100" width="42.8" height="14" fill="#7d8bff" fill-opacity="0.65"/><rect x="1100.3" y="100" width="29.4" height="14" fill="#7d8bff" fill-opacity="0.53"/><rect x="1129.7" y="100" width="12.8" height="14" fill="#7d8bff" fill-opacity="0.42"/><rect x="1142.4" y="100" width="17.6" height="14" fill="#7d8bff" fill-opacity="0.30"/></g>
+  <g clip-path="url(#bar)"><rect x="680.0" y="100" width="170.1" height="14" fill="#7d8bff" fill-opacity="1.00"/><rect x="850.1" y="100" width="158.7" height="14" fill="#7d8bff" fill-opacity="0.88"/><rect x="1008.8" y="100" width="48.6" height="14" fill="#7d8bff" fill-opacity="0.77"/><rect x="1057.4" y="100" width="42.8" height="14" fill="#7d8bff" fill-opacity="0.65"/><rect x="1100.2" y="100" width="29.4" height="14" fill="#7d8bff" fill-opacity="0.53"/><rect x="1129.6" y="100" width="12.8" height="14" fill="#7d8bff" fill-opacity="0.42"/><rect x="1142.3" y="100" width="17.7" height="14" fill="#7d8bff" fill-opacity="0.30"/></g>
   <circle cx="686" cy="136.3" r="6" fill="#7d8bff" fill-opacity="1.00"/>
   <text class="sans" x="700" y="144" font-size="22" fill="#ededf0">TypeScript <tspan class="mono" font-size="17.6" fill="#9a9ca6">35.4%</tspan></text>
   <circle cx="926" cy="136.3" r="6" fill="#7d8bff" fill-opacity="0.88"/>
